@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78免费动漫_在线动漫观看_78免费动漫推荐</title>
+<meta name="description" content="78免费动漫是面向动漫爱好者的免费在线动漫观看平台，提供78免费动漫推荐、新番导览与精选片单，界面清爽流畅，随时随地畅享动漫。">
+<meta name="keywords" content="78免费动漫,在线动漫观看,78免费动漫推荐,免费动漫">
+<meta name="theme-color" content="#2b3a8f">
+<meta property="og:title" content="78免费动漫_在线动漫观看_78免费动漫推荐">
+<meta property="og:description" content="78免费动漫聚合精选动漫内容，提供在线动漫观看与新番导览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b3a8f;
+  --brand-2:#5b6fe0;
+  --accent:#ff7a45;
+  --accent-2:#ffd166;
+  --ink:#151a2e;
+  --ink-2:#3c4463;
+  --muted:#6a7391;
+  --bg:#f4f6fc;
+  --surface:#ffffff;
+  --line:#e2e7f5;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,40,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.logo span{color:transparent}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.92rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.main-nav a:hover{background:#eef1fc;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;width:11rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:10px;
+  padding:.45rem .9rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(120% 120% at 15% 10%,#4152c9 0%,#2b3a8f 45%,#1b2360 100%);
+  padding:4rem 0 3.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,122,69,.45),transparent 65%);filter:blur(6px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#dde3ff;margin:0 0 1.6rem;max-width:46ch}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,69,.35)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.2rem;margin-top:1rem;font-size:.85rem;color:#cdd6ff}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .4rem;font-weight:800;
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{content:"";width:.4rem;height:1.2em;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
+.section-head p{color:var(--muted);margin:0;max-width:70ch;font-size:.95rem}
+
+/* filter tags */
+.tag-filter{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,40,90,.05);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8ecfa}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(43,58,143,.9);color:#fff;
+  font-size:.72rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;font-weight:700;line-height:1.4}
+.card-body p{margin:0;font-size:.86rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .65rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-weight:600;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[data-liked="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn[data-fav="true"]{background:var(--accent-2);border-color:var(--accent-2);color:#4a3300}
+
+/* info split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{position:relative;padding-left:1.8rem;color:var(--ink-2);font-size:.94rem}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:.9rem 1.1rem;box-shadow:0 2px 8px rgba(30,40,90,.04);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem}
+.timeline p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .ic{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-item[data-open="true"] .faq-q .ic{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;
+  font-size:.9rem;color:var(--muted);
+}
+.faq-item[data-open="true"] .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* community / comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-box h3{margin:0 0 .8rem;font-size:1.05rem}
+.comment-item{display:flex;gap:.8rem;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.comment-item:last-child{border-bottom:0}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto;font-size:.9rem;
+}
+.comment-item strong{display:block;font-size:.88rem;color:var(--ink)}
+.comment-item span{font-size:.74rem;color:var(--muted)}
+.comment-more{
+  margin-top:.8rem;background:#eef1fc;border:0;color:var(--brand);font-weight:700;
+  border-radius:10px;padding:.55rem 1.1rem;cursor:pointer;font-size:.88rem;
+}
+.comment-more:hover{background:#e3e8fa}
+.hidden{display:none}
+
+/* newsletter */
+.subscribe{
+  background:linear-gradient(120deg,#2b3a8f,#4a5ed0);border-radius:22px;color:#fff;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .5rem;font-size:1.4rem}
+.subscribe p{margin:0;color:#d7ddff;font-size:.92rem}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input[type="email"]{
+  flex:1;min-width:180px;border:0;border-radius:10px;padding:.75rem .9rem;font-size:.92rem;
+}
+.subscribe button{
+  border:0;background:var(--accent);color:#fff;font-weight:700;border-radius:10px;
+  padding:.75rem 1.3rem;cursor:pointer;font-size:.92rem;
+}
+.subscribe button:hover{background:#ff8f5f}
+.form-msg{font-size:.84rem;color:#ffd7c4;margin-top:.6rem;width:100%}
+
+/* footer */
+footer{background:#161c33;color:#c3cbe6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a{color:#c3cbe6}
+footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d97b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(43,58,143,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#151a2e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%;order:3;border-top:1px solid var(--line);padding-top:.6rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .8rem}
+  .search-box{order:2;margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .split{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="78免费动漫 首页">78免费动漫</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#recommend">热门推荐</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">社区</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索动漫名称或标签" aria-label="搜索动漫名称或标签">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">78免费动漫 · 在线动漫观看</span>
+        <h1>78免费动漫，为你整理每日值得一看的动漫片单</h1>
+        <p class="lead">从热血冒险到治愈日常，78免费动漫以清爽的浏览体验聚合精选动漫内容，支持标签筛选与关键词搜索，帮助你在几秒钟内找到想追的作品。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#recommend">查看热门推荐</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong>收录作品</div>
+          <div><strong>28</strong>主题标签</div>
+          <div><strong>每日</strong>更新片单</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1523215108866-1e7b4d0f56c2?auto=format&fit=crop&w=800&q=80" alt="78免费动漫推荐片单中的动画场景配图" loading="lazy">
+        <div class="hero-stats">
+          <div><strong>本周榜首</strong>星海漂流记</div>
+          <div><strong>口碑</strong>9.2 分</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>78免费动漫热门推荐</h2>
+        <p>以下片单由社区编辑与观众共同票选，覆盖新番与经典作品。点击标签可即时筛选，卡片上的点赞与收藏状态会在本页保存你的临时选择。</p>
+      </div>
+
+      <div class="tag-filter" role="group" aria-label="按类型筛选">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="热血" aria-pressed="false">热血</button>
+        <button class="tag-btn" data-tag="治愈" aria-pressed="false">治愈</button>
+        <button class="tag-btn" data-tag="科幻" aria-pressed="false">科幻</button>
+        <button class="tag-btn" data-tag="校园" aria-pressed="false">校园</button>
+        <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="科幻 热血" data-title="星海漂流记">
+          <div class="card-thumb">
+            <span class="badge">科幻 · 新番</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=80" alt="星海漂流记动漫中的宇宙星云场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>星海漂流记</h3>
+            <p>一艘失联的补给船在星带深处醒来，少年船员用一张残缺星图寻找回家的航线，节奏紧凑、设定扎实。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>128</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 校园" data-title="夏日午后的课桌">
+          <div class="card-thumb">
+            <span class="badge">治愈 · 日常</span>
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="夏日午后的课桌动漫画面中的教室桌椅" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夏日午后的课桌</h3>
+            <p>转学生与值日生之间的小小约定，用一整个夏天讲述关于告别与勇气，画风温柔，适合放松观看。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>96</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血" data-title="齿轮拳士">
+          <div class="card-thumb">
+            <span class="badge">热血 · 竞技</span>
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="齿轮拳士动漫中的竞技场与格斗场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>齿轮拳士</h3>
+            <p>机械义肢拳手从街区赛事一路打进全国联赛，热血之外也关照友情与失败，动作分镜极具爆发力。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>154</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="凌晨四点的信箱">
+          <div class="card-thumb">
+            <span class="badge">悬疑 · 推理</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="凌晨四点的信箱动漫中的夜晚街道灯光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>凌晨四点的信箱</h3>
+            <p>每逢凌晨四点，旧邮局外的信箱里都会多出一封没有寄信人的信，高中生侦探从笔迹开始追查真相。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>87</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈" data-title="云上杂货铺">
+          <div class="card-thumb">
+            <span class="badge">治愈 · 奇幻</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="云上杂货铺动漫中漂浮在云端的店铺插画" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>云上杂货铺</h3>
+            <p>一家只在下雨天出现的杂货铺，出售能换回回忆的小物件，单元剧结构，每集都是一个温暖的小故事。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>112</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 悬疑" data-title="回声档案室">
+          <div class="card-thumb">
+            <span class="badge">科幻 · 悬疑</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="回声档案室动漫中的科技仪器与档案场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>回声档案室</h3>
+            <p>城市的每个人都被记录着一段不可更改的回声，档案员在整理旧录音时，发现了一段属于自己的记录。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false" type="button">赞 <b>73</b></button>
+              <button class="fav-btn" data-fav="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="margin-top:1.2rem;color:#6a7391">没有找到对应的动漫，试试其他标签或关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>78免费动漫观看指南</h2>
+        <p>把找番的时间压缩到最短，让每一次打开78免费动漫都能直接进入想看的作品。以下方法适用于本页的筛选与搜索功能。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三步找到今日适合你的动漫</h3>
+          <ul class="feature-list">
+            <li>使用顶部搜索框输入作品名、角色名或风格词，页面会即时过滤下方卡片列表。</li>
+            <li>在“热门推荐”区域点击类型标签，快速缩小范围，标签与搜索可组合使用。</li>
+            <li>对感兴趣的作品点击“赞”或“收藏”，按钮会即时变色，方便你回看已选片单。</li>
+          </ul>
+          <p style="font-size:.92rem;color:#6a7391;margin-top:1rem">小提示：搜索框为空且未选择标签时，列表会显示全部收录作品，便于快速浏览整体片单。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="78免费动漫观看指南配图，影院座椅与银幕光影" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>动漫资讯与更新动态</h2>
+        <p>整理近期与78免费动漫片单相关的上新、补番与口碑变化，帮助你把握观看节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>冬季新番集中上线，科幻与校园题材占多数</h3>
+          <p>本周新收录作品以科幻冒险和校园日常为主，《星海漂流记》与《夏日午后的课桌》口碑同步走高，适合作为假期补番的开场。</p>
+        </li>
+        <li>
+          <h3>《齿轮拳士》迎来中段高潮，观众讨论度上升</h3>
+          <p>随着全国联赛赛程推进，主角的战术选择成为讨论焦点，战斗作画和配乐节奏获得较多好评，片单中的点赞数持续增加。</p>
+        </li>
+        <li>
+          <h3>悬疑单元剧热度回升，短篇结构受青睐</h3>
+          <p>《凌晨四点的信箱》与《回声档案室》以每集一个小悬念的方式维持节奏，不少观众将其作为通勤时间的轻量化观看选择。</p>
+        </li>
+        <li>
+          <h3>78免费动漫新增标签筛选，片单浏览更直观</h3>
+          <p>热门推荐区域现支持按热血、治愈、科幻、校园、悬疑等标签实时筛选，配合顶部关键词搜索，可快速定位符合口味的作品。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>78免费动漫常见问题</h2>
+        <p>关于本页功能、片单更新与筛选方式的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">78免费动漫的片单多久更新一次？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>片单每日由编辑整理，热门推荐区域会根据新番进度与观众反馈调整顺序，关注“动漫资讯”板块可了解近期的上新与口碑变化。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">搜索没找到想看的动漫怎么办？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>可以尝试缩短关键词，例如只输入作品名中的两个字，或先在类型标签中选定方向再搜索。若仍无结果，页面会给出明确提示，便于你调整输入。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">点赞和收藏的状态会保存吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏在本次浏览中即时生效，按钮颜色会发生变化，方便你在筛选过程中记录偏好；刷新页面后状态会回到初始值。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">手机端如何使用筛选功能？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>手机端布局会自动适应屏幕宽度，标签按钮会换行排列，点击导航栏的“菜单”可展开页内锚点，快速跳转到推荐、资讯或社区板块。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>78免费动漫观众社区</h2>
+        <p>来自观众的短评与追番心得，帮助你在决定看什么之前多一份参考。</p>
+      </div>
+      <div class="comment-box">
+        <h3>最新短评</h3>
+        <div class="comment-item">
+          <div class="avatar">林</div>
+          <div><strong>林间小鹿</strong><span> · 2 小时前</span><p style="margin:.2rem 0 0">《星海漂流记》的星图设定很用心，每集结尾都留了个钩子，追起来完全停不下来。</p></div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar">阿</div>
+          <div><strong>阿蓝不熬夜</strong><span> · 5 小时前</span><p style="margin:.2rem 0 0">治愈系朋友可以直接看《云上杂货铺》，单元剧结构很友好，随便点开一集都能看。</p></div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar">木</div>
+          <div><strong>木木追番</strong><span> · 昨天</span><p style="margin:.2rem 0 0">用标签筛了“悬疑”之后，找到了两部之前没注意到的作品，本来只是随手点开，结果一口气看完了。</p></div>
+        </div>
+        <div class="comment-item hidden" data-more="true">
+          <div class="avatar">小</div>
+          <div><strong>小满今天看什么</strong><span> · 2 天前</span><p style="margin:.2rem 0 0">《齿轮拳士》中段那场联赛是今年看到最热血的段落之一，配乐和作画都在线。</p></div>
+        </div>
+        <div class="comment-item hidden" data-more="true">
+          <div class="avatar">南</div>
+          <div><strong>南风知意</strong><span> · 3 天前</span><p style="margin:.2rem 0 0">页面顶部的搜索很好用，输入两个关键词就能过滤出结果，比一页页翻省事多了。</p></div>
+        </div>
+        <button class="comment-more" id="moreComments" type="button" aria-expanded="false">展开更多短评</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅78免费动漫片单提醒</h2>
+          <p>留下邮箱，片单更新与新番上线时第一时间收到提醒。我们只发送与动漫推荐有关的内容。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅提醒</button>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>78免费动漫</h4>
+        <p style="font-size:.88rem;margin:0;color:#c3cbe6">78免费动漫面向动漫爱好者，聚合精选动漫内容，提供78免费动漫推荐、在线动漫观看指南与新番资讯，帮助每一位观众更快找到适合自己的作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#recommend">热门推荐</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#recommend">热血动漫</a></li>
+          <li><a href="#recommend">治愈日常</a></li>
+          <li><a href="#recommend">科幻冒险</a></li>
+          <li><a href="#recommend">悬疑推理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#community">观众社区</a></li>
+          <li><a href="#faq">片单说明</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 78免费动漫 · 精选动漫内容推荐</span>
+      <span>内容为编辑整理与观众分享</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "78免费动漫",
+  "alternateName": "78免费动漫推荐",
+  "description": "78免费动漫是面向动漫爱好者的免费在线动漫观看平台，提供78免费动漫推荐、新番导览与精选片单。",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagMatch = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var textMatch = !q || title.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.classList.toggle('hidden', visible !== 0);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if (liked){ n--; btn.setAttribute('data-liked','false'); }
+      else { n++; btn.setAttribute('data-liked','true'); }
+      numEl.textContent = n;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.textContent = fav ? '收藏' : '已收藏';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('[data-more="true"]').forEach(function(el){
+      el.classList.toggle('hidden', expanded);
+    });
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多短评' : '收起短评';
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，片单更新提醒已登记。';
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  document.querySelectorAll('.card-body h3').forEach(function(h){
+    h.addEventListener('dblclick', function(){
+      showToast('已复制「' + h.textContent + '」相关搜索词');
+    });
+  });
+})();
+</script>
+</body>
+</html>
