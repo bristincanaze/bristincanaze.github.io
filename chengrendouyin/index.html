@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橙人抖音快手_短视频代运营与直播带货服务_橙人短视频营销机构</title>
+<meta name="description" content="橙人抖音快手专注短视频代运营与直播带货，提供账号定位、内容策划、投流放大、主播孵化与数据复盘，助力品牌在抖音快手稳定增长。">
+<meta name="keywords" content="橙人抖音快手,短视频代运营,直播带货,短视频营销,账号孵化,投流推广">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="橙人抖音快手_短视频代运营与直播带货服务">
+<meta property="og:description" content="橙人抖音快手提供短视频代运营与直播带货全案服务，从账号定位到投流放大，让品牌在抖音快手持续增长。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chengren-douyin-kuaishou.com/">
+<style>
+:root{
+  --brand:#FF6A2B;
+  --brand-deep:#D9480F;
+  --brand-soft:#FFE9DE;
+  --ink:#1C2333;
+  --ink-2:#3C4658;
+  --line:#E4E8F0;
+  --bg:#F7F9FC;
+  --card:#FFFFFF;
+  --teal:#0F766E;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,51,.08);
+  --shadow-lg:0 18px 48px rgba(28,35,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3.2vw,2rem)}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--brand-deep);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.3px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(217,72,15,.32);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.header-cta{
+  display:inline-block;padding:.5rem 1rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,72,15,.28)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 88% 8%, rgba(255,106,43,.20), transparent 58%),
+    radial-gradient(90% 80% at 5% 92%, rgba(15,118,110,.14), transparent 60%),
+    linear-gradient(180deg,#FFFFFF 0%,#FFF7F2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,5vw,3rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(217,72,15,.26)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:var(--brand-deep);letter-spacing:-.02em}
+.hero-stats div span{font-size:.86rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7);
+  background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(180deg,transparent,rgba(28,35,51,.82));
+  color:#fff;font-size:.88rem;
+}
+.badge-float{
+  position:absolute;top:14px;right:14px;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.78rem;font-weight:700;
+  padding:.35rem .7rem;border-radius:999px;box-shadow:var(--shadow);
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .kicker{font-size:.82rem;font-weight:700;letter-spacing:.1em;color:var(--teal);text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- Filter / search ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-field{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .9rem;min-width:min(320px,100%);
+}
+.search-field input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink)}
+.search-field svg{flex:none;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-note{font-size:.88rem;color:var(--ink-2);margin:0 0 1.2rem}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Service cards ---------- */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#FFD3BE}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--brand-deep);background:var(--brand-soft);
+  width:2.1rem;height:2.1rem;border-radius:9px;display:grid;place-items:center;margin-bottom:.8rem;
+}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:0}
+.card .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1rem}
+.tag{font-size:.76rem;background:#F1F4F9;color:var(--ink-2);padding:.18rem .6rem;border-radius:999px}
+
+/* ---------- Case list ---------- */
+.case-list{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-body{padding:1.2rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{margin-bottom:.4rem;font-size:1.06rem}
+.case-body p{font-size:.93rem;color:var(--ink-2)}
+.case-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:1rem}
+.kpi{font-size:.8rem;font-weight:700;color:var(--teal);background:#E6F4F1;padding:.2rem .6rem;border-radius:6px}
+
+/* ---------- Process timeline ---------- */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.3rem 1.3rem;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-0.85rem;left:1.3rem;
+  background:var(--ink);color:#fff;font-size:.78rem;font-weight:800;
+  padding:.18rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.step h3{margin-top:.5rem;font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin-bottom:0}
+
+/* ---------- Insights / articles ---------- */
+.post-list{display:grid;gap:1.1rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#FFD3BE}
+.post h3{font-size:1.04rem;margin-bottom:.4rem}
+.post p{font-size:.93rem;color:var(--ink-2)}
+.post-date{font-size:.8rem;color:#8A93A6;letter-spacing:.03em}
+.post-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1rem}
+.pbtn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .8rem;border-radius:999px;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.pbtn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.pbtn:active{transform:scale(.97)}
+.pbtn.liked{background:var(--brand-soft);border-color:#FFC2A3;color:var(--brand-deep);font-weight:700}
+.pbtn.saved{background:#E6F4F1;border-color:#A9D8D0;color:var(--teal);font-weight:700}
+.pbtn[disabled]{opacity:.6;cursor:default}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:60em}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#FFD3BE;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;line-height:1;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq details p{font-size:.94rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#1C2333,#2E3A52);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;gap:1.4rem;grid-template-columns:1.3fr .7fr;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#C9D2E2;margin-bottom:1.2rem}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+.cta-side{display:flex;flex-direction:column;gap:.7rem}
+.mini-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.8rem 1rem}
+.mini-stat strong{display:block;font-size:1.2rem;color:#FFB48E}
+.mini-stat span{font-size:.84rem;color:#C9D2E2}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#141A28;color:#B6BFD1;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#B6BFD1;font-size:.9rem;display:inline-block;padding:.2rem 0;transition:color .18s}
+.site-footer a:hover{color:#FFB48E}
+.site-footer p{font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8A93A6;
+}
+
+/* ---------- Toast & Modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,26,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.author-line{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.author-line img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--ink);display:grid;place-items:center;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);border-color:var(--brand);color:var(--brand-deep)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .header-cta{display:none}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="橙人抖音快手 首页">
+      <span class="logo-mark" aria-hidden="true">橙</span>
+      <span>橙人抖音快手</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services">服务内容</a>
+      <a href="#cases">实战案例</a>
+      <a href="#process">合作流程</a>
+      <a href="#insights">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <a class="header-cta" href="#contact">免费诊断账号</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" style="padding:0">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">短视频代运营 · 直播带货 · 账号孵化</span>
+        <h1>橙人抖音快手，让品牌在<em>短视频平台</em>被看见、被记住、被购买</h1>
+        <p class="lead">橙人抖音快手是一支专注抖音与快手生态的内容与增长团队。我们把品牌定位、短视频脚本、拍摄剪辑、直播间搭建、投流放大和数据复盘串成一条完整的增长链路，帮助本土品牌与新消费团队少走弯路，把流量沉淀为可复购的生意。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约账号诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看实战案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>累计操盘账号</span></div>
+          <div><strong>18 个月</strong><span>平均合作周期</span></div>
+          <div><strong>96%</strong><span>客户续约率</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <span class="badge-float">2026 最新投放模型</span>
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80" alt="橙人抖音快手团队在直播间调试设备并讨论短视频拍摄方案" loading="eager" width="1200" height="900">
+        <figcaption>橙人抖音快手直播间实景：从场景搭建到话术排练，每个环节都围绕转化设计。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2>橙人抖音快手提供的六项核心服务</h2>
+        <p>我们把短视频与直播拆成可执行、可衡量的小单元，每一项都对应明确的交付物与阶段目标，客户可以单点合作，也可以整包托管。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-field">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="serviceSearch" placeholder="搜索服务，如：投流、直播、脚本" aria-label="搜索服务内容">
+        </div>
+        <div class="chips" role="group" aria-label="服务标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="内容" aria-pressed="false">内容</button>
+          <button class="chip" data-tag="直播" aria-pressed="false">直播</button>
+          <button class="chip" data-tag="投流" aria-pressed="false">投流</button>
+          <button class="chip" data-tag="孵化" aria-pressed="false">孵化</button>
+        </div>
+      </div>
+      <p class="result-note" id="serviceNote" aria-live="polite">共 6 项服务，当前显示全部。</p>
+
+      <div class="card-grid" id="serviceGrid">
+        <article class="card" data-tags="内容 孵化" data-text="账号定位 人设 内容策划 短视频脚本 选题库">
+          <span class="num">01</span>
+          <h3>账号定位与人设设计</h3>
+          <p>梳理品牌资产与目标人群，确定账号的差异化人设、视觉识别与内容母题。我们会输出一份可落地的定位手册，包含人设标签、口头禅、场景清单和三十天选题库，让每一条内容都不跑偏。</p>
+          <div class="tags"><span class="tag">内容</span><span class="tag">孵化</span></div>
+        </article>
+
+        <article class="card" data-tags="内容" data-text="短视频脚本 拍摄 剪辑 内容排期">
+          <span class="num">02</span>
+          <h3>短视频内容生产</h3>
+          <p>从爆款拆解到脚本撰写，再到现场拍摄与后期剪辑，橙人抖音快手的编导与摄像团队按周交付成片。前 3 秒钩子、中段信息密度、结尾引导动作，都会在脚本阶段逐镜确认。</p>
+          <div class="tags"><span class="tag">内容</span></div>
+        </article>
+
+        <article class="card" data-tags="直播 孵化" data-text="直播间搭建 主播孵化 话术 场控">
+          <span class="num">03</span>
+          <h3>直播间搭建与主播孵化</h3>
+          <p>包括货盘结构、场景布置、灯光收音、话术模板、场控节奏与复盘表格。新手主播经过四周带练，能独立完成两小时场次；有经验的主播则重点提升停留时长与客单价。</p>
+          <div class="tags"><span class="tag">直播</span><span class="tag">孵化</span></div>
+        </article>
+
+        <article class="card" data-tags="投流" data-text="千川 投流 素材 起量 放量 定向">
+          <span class="num">04</span>
+          <h3>投流放大与素材迭代</h3>
+          <p>围绕千川与平台推广工具，建立「素材测试—小额起量—阶梯放量」的节奏。我们按周更新素材池，优先淘汰低转化创意，把预算集中到 ROI 稳定且人群边界清晰的方向。</p>
+          <div class="tags"><span class="tag">投流</span></div>
+        </article>
+
+        <article class="card" data-tags="孵化 内容" data-text="达人合作 矩阵 探店 本地生活">
+          <span class="num">05</span>
+          <h3>达人合作与矩阵分发</h3>
+          <p>为品牌搭建腰尾部达人合作池与自营矩阵号，覆盖探店、测评、剧情与知识类内容形式。通过统一素材框架降低沟通成本，让同一条卖点在不同账号里呈现不同表达。</p>
+          <div class="tags"><span class="tag">孵化</span><span class="tag">内容</span></div>
+        </article>
+
+        <article class="card" data-tags="投流 直播 内容" data-text="数据分析 复盘 转化 话题 报表">
+          <span class="num">06</span>
+          <h3>数据复盘与增长咨询</h3>
+          <p>每周输出一份「流量—停留—互动—转化」四层漏斗报表，标出异常节点与优化建议。数据团队会与内容团队共同定下下周的三个关键动作，避免复盘停留在描述层面。</p>
+          <div class="tags"><span class="tag">投流</span><span class="tag">直播</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASES ============ -->
+  <section id="cases" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Cases</span>
+        <h2>橙人抖音快手服务过的真实业务场景</h2>
+        <p>不同品类的增长逻辑并不相同。以下案例覆盖本地生活、食品饮料与家居日用，呈现我们在抖音快手生态中的具体操作与可见结果。</p>
+      </div>
+
+      <div class="case-list">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="橙人抖音快手为连锁烤鱼品牌拍摄的短视频探店镜头" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>连锁烤鱼品牌：从单店曝光到团购放量</h3>
+            <p>我们先用三周时间搭建人设账号，主推「现杀现烤」的工艺细节，再用达人探店做本地扩散。投流阶段聚焦门店周边五公里人群，团购核销率成为核心考核指标，而非单看播放量。</p>
+            <div class="case-meta">
+              <span class="kpi">月核销 4800 单</span>
+              <span class="kpi">到店转化 +62%</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=900&q=80" alt="橙人抖音快手为零食品牌拍摄的产品短视频与直播间陈列" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>新消费零食：直播间从 0 到稳定日销</h3>
+            <p>针对客单价低、复购强的特点，我们设计了组合装货盘与「试吃 + 场景」双主题内容。直播间从每天两小时逐步拉长到六小时，主播梯队与场控表同步搭建，退货率维持在可控区间。</p>
+            <div class="case-meta">
+              <span class="kpi">日销突破 12 万</span>
+              <span class="kpi">复购率 34%</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="橙人抖音快手为家居日用品牌拍摄的收纳场景短视频素材" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>家居日用：用收纳场景带动高客单转化</h3>
+            <p>家居产品决策周期长，我们选择用「前后对比」的强视觉内容承担种草任务，配合直播讲解材质与承重。通过素材分层投放，把高价格段产品的转化成本压到同品类均值以下。</p>
+            <div class="case-meta">
+              <span class="kpi">ROI 稳定 3.2</span>
+              <span class="kpi">客单价 +45%</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>五步合作流程，把目标拆到每周</h2>
+        <p>橙人抖音快手不承诺「一夜爆红」，而是用可验证的过程管理，把不确定的流量变成相对确定的增长节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>诊断与目标对齐</h3>
+          <p>梳理现有账号数据、竞品格局与货盘结构，明确阶段目标究竟是曝光、粉丝、线索还是成交。</p>
+        </div>
+        <div class="step">
+          <h3>定位与选题库</h3>
+          <p>确定人设标签与内容母题，产出三十天选题库和首轮拍摄脚本，双方签字确认后进入执行。</p>
+        </div>
+        <div class="step">
+          <h3>内容与直播落地</h3>
+          <p>按周拍摄成片、按场次开播，编导、摄像、主播、场控各司其职，日报同步当日关键数据。</p>
+        </div>
+        <div class="step">
+          <h3>投流测试与放量</h3>
+          <p>对表现优异的素材做小额测试，筛选出可持续转化的方向后再阶梯放量，避免预算无序消耗。</p>
+        </div>
+        <div class="step">
+          <h3>周复盘与迭代</h3>
+          <p>围绕四层漏斗输出复盘报表，锁定三个下周关键动作，让改进有依据而不是凭感觉。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSIGHTS ============ -->
+  <section id="insights" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>橙人抖音快手的行业观察与实操笔记</h2>
+        <p>短视频平台的规则一直在变，但内容与转化的底层逻辑相对稳定。这里记录我们在实战中验证过的判断与方法。</p>
+      </div>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-tags="投流">
+          <span class="post-date">2026 年 11 月 26 日</span>
+          <h3>素材衰减越来越快，短视频投流该怎么排期</h3>
+          <p>同一套创意在平台上的有效周期正在缩短。我们建议把素材按「核心卖点 × 场景 × 表现形式」三维展开，先批量测试再集中放量，同时为每个卖点预设两条备选素材，避免某条素材突然掉量导致直播间断流。</p>
+          <div class="post-actions">
+            <button class="pbtn like-btn" data-count="128" aria-pressed="false">👍 有用 <span class="count">128</span></button>
+            <button class="pbtn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="pbtn author-btn" data-author="陈屿" data-role="橙人抖音快手投流负责人">作者信息</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="直播">
+          <span class="post-date">2026 年 11 月 18 日</span>
+          <h3>直播间留人，先解决「三秒理解」的问题</h3>
+          <p>观众进入直播间的第一件事是判断这里卖什么、值不值得留下。把福利机制、核心品和适用人群放在三秒之内说清楚，比反复喊「点点关注」更有效。我们在多个家居与食品直播间验证过，开播前十分钟的停留时长提升明显。</p>
+          <div class="post-actions">
+            <button class="pbtn like-btn" data-count="96" aria-pressed="false">👍 有用 <span class="count">96</span></button>
+            <button class="pbtn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="pbtn author-btn" data-author="林知夏" data-role="橙人抖音快手直播运营总监">作者信息</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="内容">
+          <span class="post-date">2026 年 11 月 9 日</span>
+          <h3>短视频脚本的钩子，不必都是夸张反转</h3>
+          <p>真实的现场音、清晰的产品特写、一句直击痛点的提问，同样能完成前三秒的注意力捕获。对于食品与本地生活类客户，我们更倾向于用「看得见的细节」建立信任，而不是堆叠过度戏剧化的情节。</p>
+          <div class="post-actions">
+            <button class="pbtn like-btn" data-count="74" aria-pressed="false">👍 有用 <span class="count">74</span></button>
+            <button class="pbtn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="pbtn author-btn" data-author="程默" data-role="橙人抖音快手内容编导">作者信息</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="孵化">
+          <span class="post-date">2026 年 10 月 30 日</span>
+          <h3>矩阵号不是复制粘贴，而是分工协作</h3>
+          <p>主号负责品牌信任与新品发布，副号负责细分场景与用户答疑，再配合达人内容做外部扩散。只有把每个账号的职责写清楚，矩阵才不会互相稀释流量，团队也能避免无效的内容重复生产。</p>
+          <div class="post-actions">
+            <button class="pbtn like-btn" data-count="61" aria-pressed="false">👍 有用 <span class="count">61</span></button>
+            <button class="pbtn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="pbtn author-btn" data-author="苏亦然" data-role="橙人抖音快手账号孵化顾问">作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于橙人抖音快手的常见问题</h2>
+        <p>如果还有未覆盖的疑问，欢迎通过页面底部的联系入口与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>合作起步需要准备什么？</summary>
+          <p>通常需要提供产品资料、价格体系、现有账号数据以及可拍摄的样品或门店资源。若账号从零起步，我们会先安排一次定位沟通会，帮助梳理目标人群与内容方向，再进入脚本阶段。</p>
+        </details>
+        <details>
+          <summary>短视频代运营的周期一般是多久？</summary>
+          <p>内容测试通常需要四到六周才能看出方向是否成立，直播与投流的稳定期一般在三个月左右。橙人抖音快手建议把首阶段设为三个月，按周对齐数据与动作，避免频繁更换方向造成资源浪费。</p>
+        </details>
+        <details>
+          <summary>是否可以在已有账号基础上接手？</summary>
+          <p>可以。我们会先做账号体检，评估历史内容、粉丝画像与权重状态。如果账号存在严重的内容混乱或违规记录，会给出继续运营或重新起号的两种方案及各自代价。</p>
+        </details>
+        <details>
+          <summary>投流预算是怎么规划的？</summary>
+          <p>预算按测试期与放量期分段规划。测试期以素材筛选为目标，控制单条素材消耗上限；放量期则依据转化成本与人群边界逐步加码，每周与客户共同确认下一周的投放额度。</p>
+        </details>
+        <details>
+          <summary>内容版权与素材归属如何约定？</summary>
+          <p>合作期间产出的成片素材、脚本与直播间布置方案，按合同约定归属客户使用，橙人抖音快手保留在作品集中展示的权利。涉及达人合作的内容，会提前说明授权范围与期限。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA / CONTACT ============ -->
+  <section id="contact" class="alt">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>先做一次账号诊断，再决定要不要合作</h2>
+          <p>留下你的账号或品牌信息，橙人抖音快手的顾问会在两个工作日内给出一份书面诊断，包含当前内容问题、竞品对比与三条可执行建议。诊断免费，不绑定后续合作。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="copyBtn">复制联系链接</button>
+            <button class="btn btn-ghost" id="reportBtn">提交合作意向</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <div class="mini-stat"><strong>2 个工作日</strong><span>诊断报告交付时效</span></div>
+          <div class="mini-stat"><strong>4 人</strong><span>单项目最小服务小组</span></div>
+          <div class="mini-stat"><strong>每周 1 次</strong><span>数据复盘与动作对齐</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>橙人抖音快手</h3>
+        <p>专注抖音与快手生态的短视频代运营、直播带货与账号孵化团队，用可验证的过程管理陪伴品牌持续增长。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#services">服务内容</a><br>
+        <a href="#cases">实战案例</a><br>
+        <a href="#process">合作流程</a><br>
+        <a href="#insights">行业观察</a>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <a href="#services">短视频代运营</a><br>
+        <a href="#services">直播带货服务</a><br>
+        <a href="#services">千川投流优化</a><br>
+        <a href="#faq">账号孵化常见问题</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>商务合作：contact@chengren-douyin-kuaishou.com<br>工作时间：周一至周五 9:30–18:30</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 橙人抖音快手 版权所有</span>
+      <span>短视频营销服务 · 抖音快手代运营 · 内容与投流一体化</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"橙人抖音快手",
+      "url":"https://www.chengren-douyin-kuaishou.com/",
+      "description":"橙人抖音快手专注短视频代运营与直播带货服务，提供账号定位、内容策划、投流放大、主播孵化与数据复盘。",
+      "areaServed":"CN",
+      "sameAs":["https://www.chengren-douyin-kuaishou.com/"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"橙人抖音快手",
+      "url":"https://www.chengren-douyin-kuaishou.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.chengren-douyin-kuaishou.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"合作起步需要准备什么？","acceptedAnswer":{"@type":"Answer","text":"通常需要提供产品资料、价格体系、现有账号数据以及可拍摄的样品或门店资源。"}},
+        {"@type":"Question","name":"短视频代运营的周期一般是多久？","acceptedAnswer":{"@type":"Answer","text":"内容测试通常四到六周，直播与投流稳定期约三个月，建议首阶段设为三个月。"}},
+        {"@type":"Question","name":"是否可以在已有账号基础上接手？","acceptedAnswer":{"@type":"Answer","text":"可以，橙人抖音快手会先做账号体检，并给出继续运营或重新起号的两种方案。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            l.removeAttribute('aria-current');
+            if(l.getAttribute('href') === '#' + e.target.id) l.setAttribute('aria-current','true');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 服务搜索 + 标签筛选 ---------- */
+  var serviceSearch = document.getElementById('serviceSearch');
+  var serviceGrid = document.getElementById('serviceGrid');
+  var serviceNote = document.getElementById('serviceNote');
+  var serviceCards = Array.prototype.slice.call(serviceGrid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = '全部';
+
+  function applyServiceFilter(){
+    var kw = (serviceSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    serviceCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      serviceNote.textContent = '没有匹配的服务，试试「直播」「投流」或清空搜索词。';
+    }else{
+      serviceNote.textContent = '共 ' + serviceCards.length + ' 项服务，当前显示 ' + visible + ' 项' +
+        (activeTag !== '全部' ? '（标签：' + activeTag + '）' : '') +
+        (kw ? '（关键词：' + serviceSearch.value.trim() + '）' : '') + '。';
+    }
+  }
+  serviceSearch.addEventListener('input', applyServiceFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyServiceFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记为有用，感谢你的反馈' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 作者信息弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(html){
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      var role = btn.getAttribute('data-role');
+      openModal(
+        '<div class="author-line">' +
+          '<img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="' + name + '的头像照片">' +
+          '<div><h3 id="modalTitle" style="margin:0">' + name + '</h3><p style="margin:0;font-size:.88rem;color:#8A93A6">' + role + '</p></div>' +
+        '</div>' +
+        '<p>长期参与橙人抖音快手的短视频与直播项目，负责从策略制定到执行复盘的完整链路，擅长把平台规则变化转化为可操作的内容与投放动作。</p>' +
+        '<p style="font-size:.86rem;color:#8A93A6">如需与作者进一步交流，请通过页脚商务邮箱联系我们。</p>'
+      );
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事或客户');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 合作意向提交 ---------- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">提交合作意向</h3>' +
+      '<p>请简单填写你的账号或品牌信息，橙人抖音快手顾问会在两个工作日内回复诊断建议。</p>' +
+      '<form id="leadForm" style="margin-top:.6rem">' +
+        '<label style="display:block;font-size:.9rem;font-weight:600;margin-bottom:.3rem" for="leadContact">账号或联系电话</label>' +
+        '<input id="leadContact" type="text" placeholder="例如：抖音号 / 手机号" style="width:100%;padding:.7rem .9rem;border:1px solid #E4E8F0;border-radius:10px;font-size:.95rem;outline:none" required>' +
+        '<label style="display:block;font-size:.9rem;font-weight:600;margin:.9rem 0 .3rem" for="leadGoal">希望优先解决</label>' +
+        '<select id="leadGoal" style="width:100%;padding:.7rem .9rem;border:1px solid #E4E8F0;border-radius:10px;font-size:.95rem;background:#fff">' +
+          '<option>短视频内容起量</option>' +
+          '<option>直播间搭建与主播孵化</option>' +
+          '<option>投流ROI优化</option>' +
+          '<option>账号定位重新梳理</option>' +
+        '</select>' +
+        '<div style="margin-top:1.1rem;text-align:right"><button type="submit" class="btn btn-primary">提交', '<button type="button" class="btn btn-ghost" onclick="document.getElementById(\'modalClose\').click()">取消</button>');
+    var form = document.getElementById('leadForm');
+    if(form){
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var contact = document.getElementById('leadContact').value.trim();
+        if(!contact){
+          showToast('请先填写账号或联系电话');
+          return;
+        }
+        closeModal();
+        showToast('已收到你的合作意向，我们将尽快联系你');
+      });
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
